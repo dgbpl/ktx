@@ -117,7 +117,7 @@ async def scan_tickets(
     SHARED_CACHE[cache_key] = {"timestamp": now, "data": payload}
    
 
-
+return payload
 
 fastapi>=0.110.0
 uvicorn>=0.29.0
